@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "dgSpecHash": "x22K9lK8XqQ=",
+  "success": true,
+  "projectFilePath": "F:\\projet visual code\\start up\\systeme de defense pro\\systeme de defense pro.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\theof\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\theof\\.nuget\\packages\\microsoft.netcore.targets\\1.1.0\\microsoft.netcore.targets.1.1.0.nupkg.sha512",
+    "C:\\Users\\theof\\.nuget\\packages\\runtime.native.system\\4.3.0\\runtime.native.system.4.3.0.nupkg.sha512",
+    "C:\\Users\\theof\\.nuget\\packages\\system.diagnostics.performancecounter\\8.0.0\\system.diagnostics.performancecounter.8.0.0.nupkg.sha512",
+    "C:\\Users\\theof\\.nuget\\packages\\system.net.networkinformation\\4.3.0\\system.net.networkinformation.4.3.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "Le PackageReference System.Diagnostics.PerformanceCounter ne sera pas supprimé. Envisagez de retirer ce package de vos dépendances, car il est probablement inutile.",
+      "projectPath": "F:\\projet visual code\\start up\\systeme de defense pro\\systeme de defense pro.csproj",
+      "warningLevel": 1,
+      "filePath": "F:\\projet visual code\\start up\\systeme de defense pro\\systeme de defense pro.csproj",
+      "libraryId": "System.Diagnostics.PerformanceCounter",
+      "targetGraphs": [
+        "net10.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "Le PackageReference System.Net.NetworkInformation ne sera pas supprimé. Envisagez de retirer ce package de vos dépendances, car il est probablement inutile.",
+      "projectPath": "F:\\projet visual code\\start up\\systeme de defense pro\\systeme de defense pro.csproj",
+      "warningLevel": 1,
+      "filePath": "F:\\projet visual code\\start up\\systeme de defense pro\\systeme de defense pro.csproj",
+      "libraryId": "System.Net.NetworkInformation",
+      "targetGraphs": [
+        "net10.0-windows7.0"
+      ]
+    }
+  ]
+}

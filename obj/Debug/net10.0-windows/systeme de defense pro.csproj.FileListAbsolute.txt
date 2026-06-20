@@ -1,0 +1,21 @@
+F:\projet visual code\start up\systeme de defense pro\bin\Debug\net10.0-windows\systeme de defense pro.exe
+F:\projet visual code\start up\systeme de defense pro\bin\Debug\net10.0-windows\systeme de defense pro.deps.json
+F:\projet visual code\start up\systeme de defense pro\bin\Debug\net10.0-windows\systeme de defense pro.runtimeconfig.json
+F:\projet visual code\start up\systeme de defense pro\bin\Debug\net10.0-windows\systeme de defense pro.dll
+F:\projet visual code\start up\systeme de defense pro\bin\Debug\net10.0-windows\systeme de defense pro.pdb
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\MainWindow.g.cs
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\App.g.cs
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\systeme de defense pro_MarkupCompile.cache
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\systeme de defense pro_MarkupCompile.lref
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\MainWindow.baml
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\systeme de defense pro.g.resources
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\systeme de defense pro.GeneratedMSBuildEditorConfig.editorconfig
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\systeme de defense pro.AssemblyInfoInputs.cache
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\systeme de defense pro.AssemblyInfo.cs
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\systeme de defense pro.csproj.CoreCompileInputs.cache
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\systeme de defense pro.dll
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\refint\systeme de defense pro.dll
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\systeme de defense pro.pdb
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\systeme de defense pro.genruntimeconfig.cache
+F:\projet visual code\start up\systeme de defense pro\obj\Debug\net10.0-windows\ref\systeme de defense pro.dll
